@@ -1,0 +1,8 @@
+body { font-family: Arial; margin: 20px; background: #f8f9fa; }
+nav a { margin-right: 10px; text-decoration: none; }
+table { border-collapse: collapse; width: 80%; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+.flash { margin: 10px 0; padding: 10px; border-radius: 5px; }
+.flash.success { background: #c8f7c5; }
+.flash.danger { background: #f7c5c5; }
+.flash.info { background: #c5d8f7; }

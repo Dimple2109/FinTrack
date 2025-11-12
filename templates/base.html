@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FinTrack</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <nav>
+    {% if session.username %}
+      <b>Welcome, {{session.username}}</b> |
+      <a href="/">Home</a> |
+      <a href="/add">Add Expense</a> |
+      <a href="/logout">Logout</a>
+    {% else %}
+      <a href="/login">Login</a> |
+      <a href="/register">Register</a>
+    {% endif %}
+  </nav>
+  <hr>
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% for cat, msg in messages %}
+      <div class="flash {{cat}}">{{msg}}</div>
+    {% endfor %}
+  {% endwith %}
+  {% block content %}{% endblock %}
+</body>
+</html>

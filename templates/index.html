@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>All Expenses</h2>
+<h3>Total: ₹{{total}}</h3>
+<table>
+  <tr><th>Title</th><th>Category</th><th>Amount</th><th>Date</th><th>Action</th></tr>
+  {% for e in expenses %}
+  <tr>
+    <td>{{e[1]}}</td>
+    <td>{{e[2]}}</td>
+    <td>{{e[3]}}</td>
+    <td>{{e[4]}}</td>
+    <td><a href="/delete/{{e[0]}}">❌</a></td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}
